@@ -1,0 +1,17 @@
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\ComputerAssembly.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\ComputerAssembly.AssemblyInfoInputs.cache
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\ComputerAssembly.AssemblyInfo.cs
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\ComputerAssembly.csproj.CoreCompileInputs.cache
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\ComputerAssembly.sourcelink.json
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\bin\Debug\net10.0\ComputerAssembly.exe
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\bin\Debug\net10.0\ComputerAssembly.deps.json
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\bin\Debug\net10.0\ComputerAssembly.runtimeconfig.json
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\bin\Debug\net10.0\ComputerAssembly.runtimeconfig.dev.json
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\bin\Debug\net10.0\ComputerAssembly.dll
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\bin\Debug\net10.0\ComputerAssembly.pdb
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\ComputerAssembly.dll
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\refint\ComputerAssembly.dll
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\ComputerAssembly.pdb
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\ComputerAssembly.genruntimeconfig.cache
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\ref\ComputerAssembly.dll
+C:\Users\Chicken_Chef\Desktop\Project\ComputerAssembly\obj\Debug\net10.0\Computer.1125B488.Up2Date
